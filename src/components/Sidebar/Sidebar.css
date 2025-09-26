@@ -1,0 +1,79 @@
+.sidebar{
+    width:250px;
+    background-color: #141824;
+    padding: 20px 0;
+    display:flex;
+    flex-direction:column;
+    position:fixed;
+    height: 100vh;
+    left:0;
+    top:0;
+    z-index:1000;
+}
+.sidebar-header{
+    padding: 0 20px 30px;
+    border-bottom: 1px solid #232a3a;
+    margin-bottom: 30px;
+    text-align: center;
+
+}
+.sidebar-nav{
+flex:1;
+}
+.nav-list{
+    list-style:none;
+    padding:0 15px;
+}
+.nav-item{
+    margin-bottom:8px;
+}
+.nav-link{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #ccc;
+    transition: all 0.2s ease;
+    background: none;
+    border: none;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: inherit;
+}
+.nav-link:hover{
+    background-color: #1f2535;
+    color: #fff;
+}
+.nav-link.active{
+    background-color: #2563eb;
+    color: #fff;
+}
+.nav-icon{
+    font-size: 1.2rem;
+    width: 20px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.nav-text{
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+.material-icons {
+    font-family: 'Material Icons';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 1.2rem;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+  }

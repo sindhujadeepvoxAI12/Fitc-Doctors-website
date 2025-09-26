@@ -1,0 +1,27 @@
+:root {
+  --bg: #0f1115;
+  --panel: #1a2030;
+  --panel-border: #232a3a;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --primary: #2563eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+a { color: inherit; text-decoration: none; }
+
+button { font-family: inherit; }

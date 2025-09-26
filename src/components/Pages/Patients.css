@@ -1,0 +1,259 @@
+.patients-container {
+  padding: 2rem;
+  background: #0f172a;
+  min-height: 100vh;
+  color: #e5e7eb;
+}
+
+.patients-header {
+  margin-bottom: 2rem;
+}
+
+.patients-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.patients-subtitle {
+  color: #9ca3af;
+  font-size: 1rem;
+}
+
+.patients-filters {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.search-input-container {
+  flex: 1;
+  min-width: 300px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 0.5rem;
+  color: #e5e7eb;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.search-input::placeholder {
+  color: #6b7280;
+}
+
+.status-filter {
+  padding: 0.75rem 1rem;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 0.5rem;
+  color: #e5e7eb;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.status-filter:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+.patients-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.stat-card {
+  background: #1e293b;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  border: 1px solid #334155;
+  text-align: center;
+}
+
+.stat-label {
+  color: #9ca3af;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.stat-value {
+  color: #ffffff;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.patients-table-container {
+  background: #1e293b;
+  border-radius: 0.75rem;
+  border: 1px solid #334155;
+  overflow: hidden;
+}
+
+.patients-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-header {
+  background: #0f172a;
+}
+
+.table-header-cell {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: #e5e7eb;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid #334155;
+}
+
+.table-row {
+  transition: background-color 0.2s ease;
+}
+
+.table-row:hover {
+  background: #0f172a;
+}
+
+.table-cell {
+  padding: 1rem;
+  border-bottom: 1px solid #334155;
+  vertical-align: top;
+}
+
+.patient-name {
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.patient-email {
+  color: #9ca3af;
+  font-size: 0.8rem;
+  margin-top: 0.25rem;
+}
+
+.patient-phone {
+  color: #6b7280;
+  font-size: 0.8rem;
+  margin-top: 0.25rem;
+}
+
+.patient-age-gender {
+  color: #e5e7eb;
+  font-size: 0.875rem;
+}
+
+.patient-condition {
+  color: #e5e7eb;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #ffffff;
+}
+
+.status-active {
+  background: #10b981;
+}
+
+.status-follow-up {
+  background: #f59e0b;
+}
+
+.status-completed {
+  background: #6b7280;
+}
+
+.patient-date {
+  color: #e5e7eb;
+  font-size: 0.875rem;
+}
+
+.patient-total-visits {
+  color: #3b82f6;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.no-patients {
+  text-align: center;
+  padding: 3rem;
+  color: #9ca3af;
+}
+
+.no-patients-text {
+  font-size: 1.125rem;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .patients-container {
+    padding: 1rem;
+  }
+  
+  .patients-filters {
+    flex-direction: column;
+  }
+  
+  .search-input-container {
+    min-width: auto;
+  }
+  
+  .patients-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .patients-table-container {
+    overflow-x: auto;
+  }
+  
+  .patients-table {
+    min-width: 800px;
+  }
+  
+  .table-header-cell,
+  .table-cell {
+    padding: 0.75rem 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .patients-stats {
+    grid-template-columns: 1fr;
+  }
+  
+  .table-header-cell,
+  .table-cell {
+    padding: 0.5rem 0.25rem;
+    font-size: 0.8rem;
+  }
+}

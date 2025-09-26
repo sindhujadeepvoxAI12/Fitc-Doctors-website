@@ -1,0 +1,25 @@
+.app {
+  display: flex;
+  min-height: 100vh;
+  background-color: #0f1115;
+  color: #e5e7eb;
+}
+
+.main-content {
+  margin-left: 250px; /* Keep in sync with .sidebar width */
+  display: flex;
+  flex-direction: column;
+  width: calc(100% - 250px);
+  min-height: 100vh;
+}
+
+.page-content {
+  padding: 24px;
+  background-color: #0f1115;
+}
+
+/* Utility panel look for cards (used by dashboard) */
+.dashboard-card {
+  background-color: #1a2030;
+  border: 1px solid #232a3a;
+}
